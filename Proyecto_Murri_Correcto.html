@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Área Técnica</title>
+
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #f2f2f2;
+}
+
+header {
+  background: #d0e7ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px;
+}
+.imagenes{
+  text-align: center;
+  margin-top: 20px;
+}
+
+.imagenes img{
+  margin: 10px;
+  border-radius: 10px;
+}
+.circulo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: inline-block;
+  line-height: 200px;
+  color: white;
+  margin: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.anaranjado { background: orange; }
+.verde { background: green; }
+.rojo { background: red; }
+
+.contenido {
+  display: none;
+  margin: 20px auto;
+  width: 70%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* secciones */
+.seccion {
+  background: #ddd;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* contenido interno */
+.sub {
+  display: none;
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+/* editable */
+.editable {
+  border: 1px solid #ccc;
+  padding: 5px;
+  min-height: 40px;
+  background: white;
+}
+.logos{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logos img{
+  border-radius: 15px;
+}
+header, .contenido, .circulo{
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+.circulo{
+  transition: 0.3s;
+}
+
+.circulo:hover{
+  transform: scale(1.1);
+}
+body{
+  text-align: center;
+  font-family: Arial;
+  background: linear-gradient(to right, #f2f2f2, #d0e7ff);
+}
+h1{
+  color: #003366;
+}
+
+h2{
+  color: #444;
+}
+body{
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+.circulo{
+  transition: 0.3s;
+  box-shadow: 0px 4px 10px gray;
+}
+
+.circulo:hover{
+  transform: scale(1.1);
+}
+
+.seccion{
+  background: #2193b0;
+  color: white;
+}
+
+.seccion:hover{
+  background: #ff5722;
+}
+
+.imagenes img{
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px black;
+}
+
+header, .contenido, footer{
+  box-shadow: 0px 4px 10px gray;
+  border-radius: 15px;
+}
+</style>
+
+</head>
+<body>
+<header>
+<div class="logos">
+<img src="https://colegionicolasinfantediaz.wordpress.com/wp-content/uploads/2024/09/logo.jpeg" width="100">
+<img src="https://colegionicolasinfantediaz.wordpress.com/wp-content/uploads/2024/09/logo.jpeg" width="100">
+</div>
+    <h1>Unidad Educativa</h1> 
+  <h1>"Nicolas Infante Diaz"</h1>
+  <h2>Proyecto de la Especialidad del Área Técnica</h2>
+  <h2>2026-2027</h2>
+  <h2>Murrieta Arteaga Miguel Angel</h2> 
+  <h2>3ro "N"</h2>
+</header>
+<marquee>✨ Bienvenido al Proyecto del Área Técnica ✨</marquee>
+<div class="imagenes">
+<img src="https://scontent.fuio15-1.fna.fbcdn.net/v/t39.30808-6/557403712_718244301269575_1397484166704144244_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=13d280&_nc_ohc=pUuE9EbR-VIQ7kNvwFgJAkN&_nc_oc=Ado085njOReSMg51mwG6i96yqqqj3PkDkduWLAssWfk9F-eyna_rbA1DK9Lszla05Cs&_nc_zt=23&_nc_ht=scontent.fuio15-1.fna&_nc_gid=JI79gZBsC6xwTg3GqGdYIg&_nc_ss=7b289&oh=00_Af4cmZAVj3OzazlYj7wydLog4ablrAVd4Pb7XSbmjVMKlw&oe=6A02B21F" width="400">
+<img src="D:\3ero N\Diseño Web\download (1).gif" width=300">
+<img src="D:\3ero N\Diseño Web\download.gif" width="300">
+<img src="D:\3ero N\Diseño Web\giphy (2).gif" width="300">
+</div>
+
+
+
+<!-- CÍRCULOS -->
+<div class="circulo anaranjado" onclick="mostrar('soft')">Desarrollo de Software</div>
+<div class="circulo verde" onclick="mostrar('soporte')">Soporte Informático</div>
+<div class="circulo rojo" onclick="mostrar('datos')">Ciencia de Datos</div>
+
+<!-- ================= SOFTWARE ================= -->
+<div id="soft" class="contenido">
+<p><b>Módulos Genéricos</b></p>
+  <!-- MATERIA 1 -->
+  <div class="seccion" onclick="toggle(this)">Fundamentos de las Tecnologías de la Información y la Comunicación</div>
+  <div class="sub">
+<div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+
+<div class="sub">
+
+  <!-- TABLA -->
+  <h4>Tabla</h4>
+  <table border="1" width="100%">
+    <tr>
+      <th>Prime</th>
+      <th>Style</th>
+      <th>Store</th>
+      <th>Tienda Online</th>
+    </tr>
+    <tr>
+      <td contenteditable="true">Camisetas 1.1</td>
+      <td contenteditable="true">Gorras G5</td>
+      <td contenteditable="true">Pantalonetas</td>
+      <td contenteditable="true">Promoción</td>
+    </tr>
+    <tr>
+      <td contenteditable="true>A $12</td>
+      <td contenteditable="true">A $6</td>
+      <td contenteditable="true">A $9</td>
+      <td contenteditable="true">A $16</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- GIF -->
+  <h4>GIF</h4>
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXk4czljeXptNGszYzhueXdhZGI2YndjcXZkMXlhYTVyNWhlb25lNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dyclxxPRSTJC5C2sE0/giphy.gif" width="300">
+
+  <br><br>
+
+  <!-- FORMULARIO -->
+  <h4>Formulario</h4>
+  <form>
+    <label>Nombre:</label><br>
+    <input type="text" placeholder="Escribe tu nombre"><br><br>
+
+    <label>Ubicación:</label><br>
+    <input type="text" placeholder="Escribe tu ubicación"><br><br>
+
+    <label>Que desea Comprar:</label><br>
+    <select>
+      <option>Camisetas 1.1</option>
+      <option>Gorras G5</option>
+      <option>Pantalonetas Gabardina</option>
+    </select><br><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <br>
+
+  <!-- IFRAMES (LOS 4 "FRAMES") -->
+<h4>Frames</h4>
+
+<iframe width="220" height="120" scrolling="yes"
+srcdoc="
+<body style='background:red; color:white; font-family:Arial;'>
+<h3>Información 1</h3>
+
+<p>Hola me llamó Miguel Murrieta</p>
+<p>Creé este emprendimiento a partir de una meta que cumplir</p>
+<p>Nació con la idea de crear una tienda muy grande</p>
+<p>Luego de muchas preparaciones pudimos crear la tienda</p>
+<p>Por el momento solo sera virtual</p>
+<p>Pero la meta es ir creciendo más y más</p>
+<p>Hasta que crearun lugar donde sienta que he cumplido la meta</p>
+
+</body>
+">
+</iframe>
+
+<iframe width="220" height="120" scrolling="yes"
+srcdoc="
+<body style='background:blue; color:white; font-family:Arial;'>
+<h3>Información 2</h3>
+
+<p>Edad: 17 años</p>
+<p>Curso: 3ro N</p>
+<p>Especialidad informática</p>
+<p>Estudiante a punto de finalizar su ciclo escolar</p>
+<p>Para luego ir a cumplir mi metas a lugar de donde nací</p>
+<p>Para porfin crear mis propias cosas</p>
+
+</body>
+">
+</iframe>
+
+<iframe width="220" height="120" scrolling="yes"
+srcdoc="
+<body style='background:green; color:white; font-family:Arial;'>
+<h3>Información 3</h3>
+
+<p>Nací en 2008</p>
+<p>El emprendimiento se llama con un nombre que lo representa super bien</p>
+<p>PRIME STYLE STORE</p>
+<p>Un lugar donde puedes encontrara ropa de la mejor calidad posible y al mejor precio</p>
+<p>Por supuesto siempre la mejor calidad en todas nuestras prendas.</p>
+
+</body>
+">
+</iframe>
+
+<iframe width="220" height="120" scrolling="yes"
+srcdoc="
+<body style='background:orange; color:white; font-family:Arial;'>
+<h3>Información 4</h3>
+
+<p>Vendemos Camisetas en la calidad 1.1</p>
+<p>Además tenemos pantalones cortos de tela gabardina y muy fresca</p>
+<p>También tenemos Gorras en la calidad G5 </p>
+<p>Hacemos envios o entregamos de manera personal</p>
+<p>Somos 100% seguros y tenemos garantia</p>
+<p>Nuestro número es 0968961276</p>
+
+</body>
+">
+</iframe>
+
+</div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+
+  <!-- MATERIA 2 -->
+  <div class="seccion" onclick="toggle(this)">Pensamiento Computacional y Resolución de Problemas</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+<!-- MATERIA 3 -->
+  <div class="seccion" onclick="toggle(this)">Ética, Legislación y Ciudadanía Digital</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <p><b>Módulos de Especialización</b></p>
+  <div class="seccion" onclick="toggle(this)">Programación Estructurada</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Programación Orientada a Objetos</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Base de Datos</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Aplicaciones de Escritorio</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Aplicaciones Web y Móviles</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+
+ <div class="seccion" onclick="toggle(this)">Módulo práctico/experimental  </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+
+
+</div>
+</div>
+
+
+<!-- ================= SOPORTE ================= -->
+<div id="soporte" class="contenido">
+<p><b>Módulos Genéricos</b></p>
+  <div class="seccion" onclick="toggle(this)">Fundamentos de las Tecnologías de la Información y la Comunicación</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+
+  <div class="seccion" onclick="toggle(this)">Pensamiento Computacional y Resolución de Problemas</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+  <div class="seccion" onclick="toggle(this)">Ética, Legislación y Ciudadanía Digital. </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+<p><b>Módulos Especialización</b></p>
+<div class="seccion" onclick="toggle(this)">Sistemas operativos y aplicaciones </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+<div class="seccion" onclick="toggle(this)">Mantenimiento preventivo y correctivo</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+<div class="seccion" onclick="toggle(this)">Redes y conectividad </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+
+<div class="seccion" onclick="toggle(this)">Soporte Técnico Informático</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+<div class="seccion" onclick="toggle(this)">Fundamentos básicos de Electricidad y electrónica </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Módulo práctico/experimental  </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+
+
+</div>
+</div>
+
+<!-- ================= DATOS ================= -->
+<div id="datos" class="contenido">
+<p><b>Módulos Genéricos</b></p>
+  <div class="seccion" onclick="toggle(this)">Fundamentos de las Tecnologías de la Información y la Comunicación</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Pensamiento Computacional y Resolución de Problemas</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+  <div class="seccion" onclick="toggle(this)">Ética, Legislación y Ciudadanía Digital. </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+<p><b>Módulos Especialización</b></p>
+ <div class="seccion" onclick="toggle(this)">Fundamentos de datos y programación</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Adquisición y gestión de datos</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Procesamiento y transformación de datos </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Modelado y análisis estadístico de datos </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Visualización e interpretación de datos</div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+  </div>
+ <div class="seccion" onclick="toggle(this)">Módulo práctico/experimental  </div>
+  <div class="sub">
+
+    <div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+    <div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+    <div class="sub"><div class="editable" contenteditable="true"></div></div>
+
+
+
+</div>
+</div>
+<div class="circulo" 
+style="background: purple;" 
+onclick="mostrar('ciencias')">
+Proyecto Ciencias
+</div>
+<!-- ================= PROYECTO CIENCIAS ================= -->
+<div id="ciencias" class="contenido">
+
+<p><b>Proyecto Ciencias</b></p>
+
+<div class="seccion" onclick="toggle(this)">Primer Trimestre</div>
+
+<div class="sub">
+
+<!-- AQUÍ AGREGAS TU GIF -->
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHE3OGd5MjhkOTlnZmMxeWd2ejVwejRjMGNwMmlwMTJ6NWdsZWlldSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PjTY4vqCDUBDyPtae2/giphy.gif" width="300">
+
+</div>
+
+<div class="seccion" onclick="toggle(this)">Segundo Trimestre</div>
+
+<div class="sub">
+<div class="editable" contenteditable="true"></div>
+</div>
+
+<div class="seccion" onclick="toggle(this)">Tercer Trimestre</div>
+
+<div class="sub">
+<div class="editable" contenteditable="true"></div>
+</div>
+
+</div>
+<footer style="background:#d0e7ff; padding:20px; margin-top:30px; border-radius:10px; text-align:center;">
+
+<h3>Autoría</h3>
+
+<p>Proyecto realizado por: Murrieta Arteaga Miguel Angel</p>
+
+<p>Curso: 3ro INF "N"</p>
+<img src="D:\3ero N\Diseño Web\WhatsApp Image 2026-05-01 at 23.40.42.jpeg" width="200">
+<img src="D:\3ero N\Diseño Web\giphy (3).gif" width="150">
+
+<p>Unidad Educativa "Nicolás Infante Díaz"</p>
+
+<p>Año lectivo 2026-2027</p>
+
+</footer>
+<script>
+function mostrar(id){
+  let contenidos = document.querySelectorAll('.contenido');
+  contenidos.forEach(c => c.style.display = "none");
+  document.getElementById(id).style.display = "block";
+}
+
+function toggle(elemento){
+  let siguiente = elemento.nextElementSibling;
+  if(siguiente){
+    siguiente.style.display =
+      siguiente.style.display === "block" ? "none" : "block";
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portafolio Estudiantil | Miguel Ángel</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #243047;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #45d5e8;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #45d5e8;
+}
+
+/* PORTADA */
+
+.hero {
+    background: linear-gradient(120deg, #10213d, #126b8b);
+    color: white;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #51d9e9;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #45d5e8;
+    color: #10213d;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+
+section {
+    padding: 65px 8%;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 30px;
+    color: #102b4e;
+    margin-bottom: 35px;
+}
+
+.descripcion {
+    text-align: center;
+    max-width: 750px;
+    margin: -15px auto 35px;
+    line-height: 1.7;
+}
+
+/* TARJETAS */
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #10213d12;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+}
+
+.tarjeta h3 {
+    color: #087c9b;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.icono {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* IMÁGENES */
+
+.galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* TABLA */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #102b4e;
+    color: white;
+}
+
+tr:hover {
+    background: #e9f8fc;
+}
+
+/* MULTIMEDIA */
+
+video {
+    width: 100%;
+    max-width: 750px;
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+}
+
+/* FORMULARIO */
+
+form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 18px;
+    border: 1px solid #ccd4df;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    background: #087c9b;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #102b4e;
+}
+
+/* FRAME */
+
+iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 15px;
+    background: white;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #101d35;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+footer span {
+    color: #45d5e8;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header>
+    <div class="logo">MI PORTAFOLIO</div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Sobre mí</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!-- PORTADA -->
+
+<div class="hero" id="inicio">
+
+    <h2>UNIDAD EDUCATIVA</h2>
+
+    <h1>NICOLÁS INFANTE DÍAZ</h1>
+
+    <p>
+        Bienvenidos a mi portafolio digital estudiantil,
+        un espacio donde presento mis conocimientos,
+        actividades, proyectos y aprendizajes adquiridos
+        durante mi formación académica.
+    </p>
+
+    <a href="#sobre" class="btn">Conocer más</a>
+
+</div>
+
+<!-- SOBRE MÍ -->
+
+<section id="sobre">
+
+    <h2 class="titulo">Sobre mí</h2>
+
+    <p class="descripcion">
+        Soy estudiante de Bachillerato Técnico en Informática.
+        Me interesa la tecnología, la programación, el diseño
+        de páginas web y el desarrollo de proyectos digitales.
+        Este portafolio reúne una parte de mi proceso de aprendizaje.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">🎓</div>
+            <h3>Estudiante</h3>
+            <p>Miguel Arturo Miguel Ángel</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💻</div>
+            <h3>Curso</h3>
+            <p>Tercero Informática N</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🏫</div>
+            <h3>Institución</h3>
+            <p>Unidad Educativa Nicolás Infante Díaz</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">📅</div>
+            <h3>Periodo lectivo</h3>
+            <p>2026 - 2027</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MÓDULOS -->
+
+<section id="modulos" style="background:#e8f1f8">
+
+    <h2 class="titulo">Módulos Técnicos</h2>
+
+    <p class="descripcion">
+        Durante mi formación técnica desarrollo habilidades
+        en diferentes áreas relacionadas con la informática.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">🌐</div>
+            <h3>Diseño y desarrollo web</h3>
+            <p>Creación de páginas web mediante HTML, CSS
+            y herramientas de diseño.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💾</div>
+            <h3>Programación y bases de datos</h3>
+            <p>Desarrollo de programas, consultas SQL
+            y administración de bases de datos.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🖥️</div>
+            <h3>Soporte técnico</h3>
+            <p>Mantenimiento preventivo, diagnóstico
+            y solución de problemas informáticos.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🔌</div>
+            <h3>Sistemas operativos y redes</h3>
+            <p>Instalación de sistemas operativos,
+            configuración y conexión de redes.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">📊</div>
+            <h3>Aplicaciones ofimáticas</h3>
+            <p>Uso de herramientas locales y en línea
+            para crear documentos y presentaciones.</p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">⚖️</div>
+            <h3>FOL</h3>
+            <p>Formación y orientación laboral,
+            derechos, deberes y seguridad en el trabajo.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROYECTOS -->
+
+<section id="proyectos">
+
+    <h2 class="titulo">Mis proyectos</h2>
+
+    <p class="descripcion">
+        En esta sección presento algunos de los proyectos
+        académicos y emprendimientos desarrollados durante
+        mi formación.
+    </p>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <div class="icono">🍌</div>
+            <h3>Emprendimiento gastronómico</h3>
+            <p>Proyecto de elaboración y presentación
+            de productos gastronómicos.</p>
+            <a href="https://murrietamiguel.wordpress.com/"
+            target="_blank">Ver proyecto</a>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🛒</div>
+            <h3>Tienda Punto Express Jomara</h3>
+            <p>Proyecto de tienda digital y presentación
+            de productos.</p>
+            <a href="https://murrietamiguel.wordpress.com/tienda-punto-express-jomara/"
+            target="_blank">Ver proyecto</a>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌍</div>
+            <h3>Desarrollo de páginas web</h3>
+            <p>Creación de sitios web utilizando
+            plataformas y herramientas digitales.</p>
+            <a href="http://6b21ce8e2b8f9.site123.me"
+            target="_blank">Ver proyecto</a>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🗄️</div>
+            <h3>Sistema de base de datos</h3>
+            <p>Prácticas de creación de tablas,
+            consultas y operaciones CRUD.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TABLA ACADÉMICA -->
+
+<section style="background:#e8f1f8">
+
+    <h2 class="titulo">Información académica</h2>
+
+    <table>
+
+        <tr>
+            <th>Información</th>
+            <th>Descripción</th>
+        </tr>
+
+        <tr>
+            <td>Institución</td>
+            <td>Unidad Educativa Nicolás Infante Díaz</td>
+        </tr>
+
+        <tr>
+            <td>Estudiante</td>
+            <td>Miguel Arturo Miguel Ángel</td>
+        </tr>
+
+        <tr>
+            <td>Especialidad</td>
+            <td>Bachillerato Técnico en Informática</td>
+        </tr>
+
+        <tr>
+            <td>Curso</td>
+            <td>Tercero Informática N</td>
+        </tr>
+
+        <tr>
+            <td>Periodo</td>
+            <td>2026 - 2027</td>
+        </tr>
+
+        <tr>
+            <td>Eslogan institucional</td>
+            <td>RENOVARSE ES VIVIR</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- GALERÍA -->
+
+<section id="galeria">
+
+    <h2 class="titulo">Galería de imágenes</h2>
+
+    <p class="descripcion">
+        Espacio destinado a fotografías de actividades,
+        prácticas, proyectos y experiencias estudiantiles.
+    </p>
+
+    <div class="contenedor galeria">
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+            alt="Estudiante trabajando en computadora">
+            <h3>Informática</h3>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+            alt="Desarrollo web">
+            <h3>Desarrollo web</h3>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+            alt="Trabajo en equipo">
+            <h3>Trabajo en equipo</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VIDEO -->
+
+<section style="background:#e8f1f8">
+
+    <h2 class="titulo">Galería de videos</h2>
+
+    <p class="descripcion">
+        Aquí se pueden presentar videos educativos,
+        tutoriales y evidencias de los proyectos realizados.
+    </p>
+
+    <video controls>
+        <source
+        src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+        type="video/mp4">
+        Tu navegador no soporta videos.
+    </video>
+
+</section>
+
+<!-- FRAMES / IFRAME -->
+
+<section>
+
+    <h2 class="titulo">Contenido integrado - Frames</h2>
+
+    <p class="descripcion">
+        Utilización de la etiqueta iframe para insertar
+        contenido externo dentro de una página web.
+    </p>
+
+    <iframe
+        src="https://www.wikipedia.org/"
+        title="Página integrada">
+    </iframe>
+
+</section>
+
+<!-- FORMULARIO -->
+
+<section id="contacto" style="background:#e8f1f8">
+
+    <h2 class="titulo">Formulario de contacto</h2>
+
+    <p class="descripcion">
+        Completa el siguiente formulario para compartir
+        tus comentarios sobre este portafolio.
+    </p>
+
+    <form onsubmit="enviarFormulario(event)">
+
+        <label>Nombre completo:</label>
+
+        <input type="text" id="nombre"
+        placeholder="Escribe tu nombre" required>
+
+        <label>Correo electrónico:</label>
+
+        <input type="email" id="correo"
+        placeholder="ejemplo@gmail.com" required>
+
+        <label>Curso:</label>
+
+        <select id="curso" required>
+            <option value="">Selecciona tu curso</option>
+            <option>Tercero Informática N</option>
+            <option>Otro curso</option>
+        </select>
+
+        <label>Asunto:</label>
+
+        <input type="text" id="asunto"
+        placeholder="Motivo del mensaje" required>
+
+        <label>Mensaje:</label>
+
+        <textarea id="mensaje" rows="5"
+        placeholder="Escribe tu comentario..." required></textarea>
+
+        <button type="submit">Enviar formulario</button>
+
+    </form>
+
+</section>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <h3>PORTAFOLIO ESTUDIANTIL</h3>
+
+    <p>Unidad Educativa Nicolás Infante Díaz</p>
+
+    <p>Estudiante: Miguel Arturo Miguel Ángel</p>
+
+    <p>Tercero Informática N | 2026 - 2027</p>
+
+    <p><span>RENOVARSE ES VIVIR</span></p>
+
+    <p>© 2026 - Todos los derechos reservados.</p>
+
+</footer>
+
+<script>
+
+function enviarFormulario(event) {
+
+    event.preventDefault();
+
+    const nombre = document.getElementById("nombre").value;
+
+    alert("¡Gracias, " + nombre +
+    "! Tu formulario ha sido recibido en esta demostración.");
+
+    event.target.reset();
+
+}
+
+</script>
+
+</body>
+</html>
